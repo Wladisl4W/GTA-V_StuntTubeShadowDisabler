@@ -1,0 +1,21 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Backup files
+*.bak
+
+# ScriptHookV files (user must install manually)
+ScriptHookV.dll
+ScriptHookV.log
+ScriptHookVDotNet.asi
+ScriptHookVDotNet.dll
+ScriptHookVDotNet*.dll
+ScriptHookVDotNet*.pdb
+ScriptHookVDotNet*.xml
+ScriptHookVDotNet.ini
+
+# IDE
+.vs/
+*.user
+*.suo
